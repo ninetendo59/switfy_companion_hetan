@@ -74,7 +74,7 @@ Before you can run this project, ensure you have the following installed:
   - CocoaPods
 - **Android Development**:
   - Android Studio
-  - Android SDK 21+
+  - Android SDK 30+
   - Gradle
 
 ### 42 API Credentials
@@ -90,8 +90,8 @@ Create a `.env` file in the project root with the following variables:
 ```env
 CLIENT_ID=your_client_id_here
 CLIENT_SECRET=your_client_secret_here
-REDIRECT_URI=my42app://callback
-TOKEN_EXPIRATION_MINUTES=1
+REDIRECT_URI=hetanswift://callback
+TOKEN_EXPIRATION_MINUTES=10
 ```
 
 - **TOKEN_EXPIRATION_MINUTES**: Sets how long (in minutes) before a JWT token automatically expires and forces a re-login. Default is 1 minute (matching the 42 API token lifetime). Adjust this value as needed for your use case.
@@ -100,12 +100,10 @@ TOKEN_EXPIRATION_MINUTES=1
 
 ## Installation
 
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/42School/[your-repo].git
-cd switfy_companion_hetan
-```
+### 1. Install Tools & Clone repository
+- Flutter: https://docs.flutter.dev/install
+- Android Studio (For Android)
+- xcode, cocoapods is installed (only for mac)
 
 ### 2. Install Dependencies
 
@@ -120,7 +118,8 @@ Create a `.env` file in the project root with your 42 API OAuth2 credentials:
 ```env
 CLIENT_ID=your_client_id_here
 CLIENT_SECRET=your_client_secret_here
-REDIRECT_URI=my42app://callback
+REDIRECT_URI=hetanswift://callback
+TOKEN_EXPIRATION_MINUTES=10
 ```
 
 **How to obtain these credentials:**
@@ -168,7 +167,7 @@ When registering your 42 OAuth application, configure these redirect URIs based 
 
 | Platform | Redirect URI |
 |----------|-------------|
-| iOS/Android/macOS | `my42app://callback` |
+| iOS/Android/macOS | `hetanswift://callback` |
 | Web (Development) | `http://localhost:8888/auth/callback` |
 | Windows (Development) | `http://localhost:8888/auth/callback` |
 
